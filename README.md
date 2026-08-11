@@ -1,0 +1,2 @@
+# CloudDiagnostico
+contenido de diagnostico
